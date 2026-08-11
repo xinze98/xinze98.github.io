@@ -38,8 +38,6 @@ I'm a Ph.D. student at Nanjing University of Science and Technology. My research
 </td>
 </tr>
 <!-- Design of conformal gradient heterogeneous lattices via bidirectional isoparametric mapping -->
-<div align="center">
-<table rules="none" style="width: 100%; border-collapse: collapse; border: none;">
 <tr>
 <td style="padding-right: 20px; vertical-align: top; border: none;">
     <div style="border: 0px solid #ddd; border-radius: 5px; padding: 1px; background-color: white;display: inline-block;">
