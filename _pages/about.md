@@ -22,6 +22,22 @@ I'm a Ph.D. student at Nanjing University of Science and Technology. My research
 # 📝 Publications 
 ## 2026
 
+<!-- Monotonicity-constrained Bézier surrogates for thermoelastic multiscale optimization of heterogeneous lattices -->
+<div align="center">
+<table rules="none" style="width: 100%; border-collapse: collapse; border: none;">
+<tr>
+<td style="padding-right: 20px; vertical-align: top; border: none;">
+    <div style="border: 0px solid #ddd; border-radius: 5px; padding: 1px; background-color: white;display: inline-block;">
+        <img src="/images/paper-fig/Bézier_surrogates.jpg" alt="Bézier_surrogates" 
+             style="max-width: 100%; height: auto; box-shadow: 0px 0px 10px rgba(0,0,0,0.2);display: block;">
+    </div>
+</td>
+<td style="vertical-align: top; border: none; width: 61.8%;">
+    <p><strong><a href="https://www.sciencedirect.com/science/article/pii/S0045782526005529">Monotonicity-constrained Bézier surrogates for thermoelastic multiscale optimization of heterogeneous lattices</a></strong></p>
+    <p><u>Xinze Shen</u>, Changdong Zhang, Weimin Jiang, Kanghui Song, Xudong Li, Zhendong Yang, Wenhe Liao, Dawei Li, Tingting Liu<br><em>Computer Methods in Applied Mechanics and Engineering</em>, 2026</p>
+</td>
+</tr>
+<!-- Design of conformal gradient heterogeneous lattices via bidirectional isoparametric mapping -->
 <div align="center">
 <table rules="none" style="width: 100%; border-collapse: collapse; border: none;">
 <tr>
@@ -36,6 +52,7 @@ I'm a Ph.D. student at Nanjing University of Science and Technology. My research
     <p>Cong Ai, Changdong Zhang, Kanghui Song, <u>Xinze Shen</u>, Dawei Li, Wenhe Liao, Tingting Liu<br><em>International Journal of Mechanical Sciences</em>, 2026</p>
 </td>
 </tr>
+<!-- Configuration-decoupled concurrent topology optimization of heterogeneous lattice structures -->
 <tr>
 <td style="padding-right: 20px; vertical-align: top; border: none;">
     <div style="border: 0px solid #ddd; border-radius: 5px; padding: 1px; background-color: white;display: inline-block;">
