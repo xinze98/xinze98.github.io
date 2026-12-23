@@ -38,8 +38,6 @@ I obtained my Ph.D. in Mechanical Engineering in 2026 from Nanjing University of
 </td>
 </tr>
 <!-- Monotonicity-constrained Bézier surrogates for thermoelastic multiscale optimization of heterogeneous lattices -->
-<div align="center">
-<table rules="none" style="width: 100%; border-collapse: collapse; border: none;">
 <tr>
 <td style="padding-right: 20px; vertical-align: top; border: none;">
     <div style="border: 0px solid #ddd; border-radius: 5px; padding: 1px; background-color: white;display: inline-block;">
