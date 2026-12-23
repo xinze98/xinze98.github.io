@@ -17,11 +17,26 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm a Ph.D. student at Nanjing University of Science and Technology. My research interests include structural optimization, multi-physics analysis and machine learning.
+I obtained my Ph.D. in Mechanical Engineering in 2026 from Nanjing University of Science and Technology, and my bachelor’s degree in Mechanical Engineering in 2020 from Nanjing University of Science and Technology. My research interests include structural optimization, multi-physics analysis and machine learning.
 
 # 📝 Publications 
 ## 2026
 
+<!-- Multiscale topology optimization of sheet-based TPMS interpenetrating phase composites via a hybrid configuration strategy -->
+<div align="center">
+<table rules="none" style="width: 100%; border-collapse: collapse; border: none;">
+<tr>
+<td style="padding-right: 20px; vertical-align: top; border: none;">
+    <div style="border: 0px solid #ddd; border-radius: 5px; padding: 1px; background-color: white;display: inline-block;">
+        <img src="/images/paper-fig/ICP.jpg" alt="ICP" 
+             style="max-width: 100%; height: auto; box-shadow: 0px 0px 10px rgba(0,0,0,0.2);display: block;">
+    </div>
+</td>
+<td style="vertical-align: top; border: none; width: 61.8%;">
+    <p><strong><a href="https://www.sciencedirect.com/science/article/pii/S2095034926001212">Multiscale topology optimization of sheet-based TPMS interpenetrating phase composites via a hybrid configuration strategy</a></strong></p>
+    <p>Xudong Li, Changdong Zhang, Xinyu Wang, <u>Xinze Shen</u>, Dawei Li, Tingting Liu, Wenhe Liao<br><em>Theoretical and Applied Mechanics Letters</em>, 2026</p>
+</td>
+</tr>
 <!-- Monotonicity-constrained Bézier surrogates for thermoelastic multiscale optimization of heterogeneous lattices -->
 <div align="center">
 <table rules="none" style="width: 100%; border-collapse: collapse; border: none;">
@@ -89,5 +104,5 @@ I'm a Ph.D. student at Nanjing University of Science and Technology. My research
 None.😂
 
 # 📖 Educations
-- *2020.09 - present*, **Nanjing University of Science and Technology**, Ph.D. in Mechanical Engineering. 
+- *2020.09 - 2026.11*, **Nanjing University of Science and Technology**, Ph.D. in Mechanical Engineering. 
 - *2016.09 - 2020.06*, **Nanjing University of Science and Technology**, B.Eng in Mechanical Engineering. 
